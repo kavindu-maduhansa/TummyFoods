@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/orderContainer"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/card_background"
+    android:padding="16dp"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="8dp"
+    android:elevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tvOrderId"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Order #12345"
+            android:textColor="@color/textPrimary"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvOrderStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Preparing"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            android:padding="6dp"
+            android:background="@drawable/status_preparing_bg" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvRestaurantName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="McDonald's"
+        android:textColor="@color/textSecondary"
+        android:textSize="14sp"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/tvOrderItems"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chicken Burger, French Fries, Coke"
+        android:textColor="@color/textPrimary"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+
+        <TextView
+            android:id="@+id/tvTotalAmount"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="$25.99"
+            android:textColor="@color/primary"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvOrderDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dec 25, 2023"
+            android:textColor="@color/textSecondary"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvDeliveryAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="123 Main St, City"
+        android:textColor="@color/textSecondary"
+        android:textSize="12sp"
+        android:layout_marginTop="4dp"
+        android:drawableStart="@drawable/ic_location"
+        android:drawableTint="@color/muted"
+        android:drawablePadding="4dp"
+        android:gravity="center_vertical" />
+
+    <TextView
+        android:id="@+id/tvEstimatedDelivery"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Est. delivery: 30 mins"
+        android:textColor="@color/textSecondary"
+        android:textSize="12sp"
+        android:layout_marginTop="4dp"
+        android:drawableStart="@drawable/ic_access_time"
+        android:drawableTint="@color/muted"
+        android:drawablePadding="4dp"
+        android:gravity="center_vertical" />
+
+</LinearLayout>

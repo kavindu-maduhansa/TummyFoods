@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <ScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <include layout="@layout/include_toolbar"/>
+
+            <CalendarView
+                android:id="@+id/calendarView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Subjects"
+                android:textColor="@color/textPrimary"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"/>
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView android:id="@+id/chipAll"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/chip_subject"
+                        android:textColor="@color/chipText"
+                        android:text="All" android:padding="6dp"/>
+
+                    <Space android:layout_width="8dp" android:layout_height="match_parent"/>
+
+                    <TextView android:id="@+id/chipMath"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/chip_subject"
+                        android:textColor="@color/chipText"
+                        android:text="Math" android:padding="6dp"/>
+
+                    <Space android:layout_width="8dp" android:layout_height="match_parent"/>
+
+                    <TextView android:id="@+id/chipPhysics"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/chip_subject"
+                        android:textColor="@color/chipText"
+                        android:text="Physics" android:padding="6dp"/>
+
+                    <Space android:layout_width="8dp" android:layout_height="match_parent"/>
+
+                    <TextView android:id="@+id/chipCS"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/chip_subject"
+                        android:textColor="@color/chipText"
+                        android:text="CS" android:padding="6dp"/>
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <TextView
+                android:id="@+id/tvThisDay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="This Day"
+                android:textColor="@color/textPrimary"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:id="@+id/event1"
+                style="@style/Widget.StudySync.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="3:00–3:30 PM · Math Quiz Prep"/>
+
+            <TextView
+                android:id="@+id/event2"
+                style="@style/Widget.StudySync.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="6:00–7:00 PM · Physics Lab Report"/>
+
+            <Space
+                android:id="@+id/bottomSpacer"
+                android:layout_width="match_parent"
+                android:layout_height="90dp"/>
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        app:menu="@menu/bottom_nav_menu"
+        app:itemIconTint="@color/selector_nav"
+        app:itemTextColor="@color/selector_nav"
+        app:itemBackground="@drawable/nav_item_bg"
+        app:labelVisibilityMode="labeled"
+        android:background="@color/surface"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
